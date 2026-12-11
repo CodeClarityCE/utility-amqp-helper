@@ -1,6 +1,6 @@
 module github.com/CodeClarityCE/utility-amqp-helper
 
-go 1.27.4
+go 1.27.5
 
 require (
 	github.com/CodeClarityCE/utility-types v0.0.32-alpha
